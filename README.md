@@ -10,7 +10,7 @@ GitHub Profile README
 - 🎓 BYUH student interested in cloud computing, data, and building useful tools.
 - ☁️ Learning and working with AWS and Microsoft Azure.
 - 🐧 Comfortable with Linux, containers, and scripting with Python.
-- 🌐 Building web fundamentals with HTML and CSS.
+- 🌐 Building web fundamentals with HTML, CSS, and JavaScript.
 - 🚀 Currently growing my project portfolio and working toward industry certifications.
 
 Skills & tools
