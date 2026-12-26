@@ -12,6 +12,7 @@ GitHub Profile README
 - 🐧 Comfortable with Linux, containers, and scripting with Python.
 - 🌐 Building web fundamentals with HTML and CSS.
 - 🚀 Currently growing my project portfolio and working toward industry certifications.
+
 Skills & tools
 <div align="center">
   <img src="https://skillicons.dev/icons?i=aws,azure,linux,docker,python,html,css&perline=7" alt="AWS, Azure, Linux, Docker, Python, HTML, and CSS icons" />
