@@ -41,11 +41,18 @@ Credly profile: https://www.credly.com/users/jared-allen-wenceslao
 
 <div align="center">
   <img src="https://credly-readme-stats.onrender.com/api/stats?username=jared-allen-wenceslao&theme=tokyonight" alt="Credly badge statistics" />
-  <br />
-  <img src="https://credly-readme-stats.onrender.com/api/grid?username=jared-allen-wenceslao&theme=tokyonight&columns=4&rows=3" alt="Credly badge grid" />
 </div>
 
+### My Credly Badges
+
+<!-- START_SECTION:badges -->
+<!-- This section is automatically updated by .github/workflows/update-credly-badges.yml -->
+<!-- END_SECTION:badges -->
+
 <a href="https://www.credly.com/users/jared-allen-wenceslao">View and verify all badges on Credly</a>
+
+<details>
+<summary>Badge details (issuer & issue dates)</summary>
 
 The badges below are listed with the titles and issue dates shown on Credly. AWS Academy and Red Hat entries are training or course badges; they are not presented here as professional certification exams.
 
@@ -62,13 +69,15 @@ The badges below are listed with the titles and issue dates shown on Credly. AWS
 | Red Hat System Administration II (RH134 — RHA), Version 10 (Course Attendance) | Red Hat Academy | Mar 24, 2026 |
 | Red Hat System Administration I (RH124 — RHA), Version 9.3 (Course Attendance) | Red Hat Academy | Nov 15, 2025 |
 
+</details>
+
 ## Projects
 
 A few projects I’m building or plan to add here:
 
-- ☁️ **Cloud project** — Describe an AWS or Azure deployment, what it does, and what you learned. · [View repository](https://github.com/HEYITSJALLEN)
-- 🐍 **Python project** — Describe a script, app, or automation project. · [View repository](https://github.com/HEYITSJALLEN)
-- 🐳 **Docker project** — Describe how you containerized an application or service. · [View repository](https://github.com/HEYITSJALLEN)
+- ☁️ **Cloud project** — Describe an AWS or Azure deployment, what it does, and what you learned. · [View repositories](https://github.com/HEYITSJALLEN?tab=repositories)
+- 🐍 **Python project** — Describe a script, app, or automation project. · [View repositories](https://github.com/HEYITSJALLEN?tab=repositories)
+- 🐳 **Docker project** — Describe how you containerized an application or service. · [View repositories](https://github.com/HEYITSJALLEN?tab=repositories)
 
 ## GitHub activity
 
