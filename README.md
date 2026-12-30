@@ -51,26 +51,6 @@ Credly profile: https://www.credly.com/users/jared-allen-wenceslao
 
 <a href="https://www.credly.com/users/jared-allen-wenceslao">View and verify all badges on Credly</a>
 
-<details>
-<summary>Badge details (issuer & issue dates)</summary>
-
-The badges below are listed with the titles and issue dates shown on Credly. AWS Academy and Red Hat entries are training or course badges; they are not presented here as professional certification exams.
-
-| Badge | Issuer | Issued |
-| --- | --- | --- |
-| AWS Academy Graduate — Cloud Architecting (Training Badge) | Amazon Web Services Training and Certification | Mar 6, 2026 |
-| AWS Academy Graduate — Cloud Data Pipeline Builder (Training Badge) | Amazon Web Services Training and Certification | Jun 19, 2026 |
-| AWS Academy Graduate — Cloud Developing (Training Badge) | Amazon Web Services Training and Certification | May 29, 2026 |
-| AWS Academy Graduate — Cloud Foundations (Training Badge) | Amazon Web Services Training and Certification | Apr 9, 2025 |
-| AWS Academy Graduate — Data Engineering (Training Badge) | Amazon Web Services Training and Certification | May 19, 2025 |
-| AWS Academy Graduate — Machine Learning Foundations (Training Badge) | Amazon Web Services Training and Certification | Jun 9, 2026 |
-| AWS Academy Graduate — Microservices and CI/CD Pipeline (Training Badge) | Amazon Web Services Training and Certification | Jun 17, 2026 |
-| Network Support and Security | Cisco Networking Academy | Jul 11, 2026 |
-| Red Hat System Administration II (RH134 — RHA), Version 10 (Course Attendance) | Red Hat Academy | Mar 24, 2026 |
-| Red Hat System Administration I (RH124 — RHA), Version 9.3 (Course Attendance) | Red Hat Academy | Nov 15, 2025 |
-
-</details>
-
 ## Projects
 
 A few projects I’m building or plan to add here:
